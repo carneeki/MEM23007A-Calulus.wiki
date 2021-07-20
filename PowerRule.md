@@ -1,9 +1,10 @@
 # Power Rule
 
-Deriving the power rule, recall from [[FTC]]:
+Deriving the power rule, recall from Fundamental Theorem of Calculus:
 
-$ f'(x) = \lim_{h \to 0} \frac{f(x+h)-f(x)}{h}$
-Expand:
+$ f'(x) = \lim_{h \to 0} \frac{f(x+h)-f(x)}{h}\\$
+
+substitute $x^2$ in to $f(x)$:
 
 $ = \lim_{h \to 0} \frac{x^2+2h+h^2-x^2}{h}$
 
