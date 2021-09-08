@@ -1,21 +1,42 @@
 # Calculus Formula Sheet
 
-Last updated: 2021-07-26 09:29:00. Please contact
+Last updated: 2021-08-02 09:50:00. Please contact
 Adam Carmichael <[carneeki@carneeki.net](mailto:carneeki@carneeki.net)>
 for updates / changes.
 
-## Differentiation
+- [Calculus Formula Sheet](#calculus-formula-sheet)
+  - [Fundamental Theorem of Calculus (FTC)](#fundamental-theorem-of-calculus-ftc)
+  - [Differentiation](#differentiation)
+    - [Differentiation :: Power Rule](#differentiation--power-rule)
+    - [Differentiation :: Sum Rule](#differentiation--sum-rule)
+    - [Differentiation :: Constant Rule](#differentiation--constant-rule)
+    - [Differentiation :: Product rule](#differentiation--product-rule)
+    - [Differentiation :: Quotient rule](#differentiation--quotient-rule)
+    - [Differentiation :: Chain rule](#differentiation--chain-rule)
+    - [Differentiation :: Trig functions](#differentiation--trig-functions)
+    - [Differentiation :: Log Natural & Euler's Number](#differentiation--log-natural--eulers-number)
+  - [Integration](#integration)
+    - [Integration :: Constants](#integration--constants)
+    - [Integration :: Anti-Power rule](#integration--anti-power-rule)
+    - [Integration :: Integration by Parts (Anti-Product & Anti-Quotient)](#integration--integration-by-parts-anti-product--anti-quotient)
+    - [Integration :: Anti-Chain Rule (U-substitution)](#integration--anti-chain-rule-u-substitution)
+    - [Integration :: Trig Functions](#integration--trig-functions)
+    - [Integration :: Log Natural & Euler's Number](#integration--log-natural--eulers-number)
 
-### Fundamental Theorem of Calculus (FTC)
+<div style="page-break-after: always;"></div>
 
-This rule underpins all the differentiation rules and can be used to derive
-them. If you can only remember one rule, this is it.
+## Fundamental Theorem of Calculus (FTC)
+
+This rule underpins all the differentiation and integration rules and can be used
+to derive them. If you can only remember one rule, this is it.
 
 $$
 \begin{align}
 f'(x) &= \lim_{h \to 0} \frac{f(x+h)-f(x)}{h}
 \end{align}
 $$
+
+## Differentiation
 
 ### Differentiation :: Power Rule
 
@@ -30,7 +51,18 @@ $$
 
 $$
 \begin{align}
-\frac{d}{dx} \Bigl[ f(x) + g(x)\Bigr] &= \frac{d}{dx} f(x) + \frac{d}{dx} g(x)
+\frac{d}{dx} \Bigl[ f(x) + g(x)\Bigr] &= \frac{d}{dx} f(x) + \frac{d}{dx} g(x) \\
+\frac{d}{dx} \Bigl[ f(x) - g(x)\Bigr] &= \frac{d}{dx} f(x) - \frac{d}{dx} g(x)
+\end{align}
+$$
+
+### Differentiation :: Constant Rule
+
+When a function is multiplied by a constant, it can be pulled out the front.
+
+$$
+\begin{align}
+\frac{d}{dx} \Bigl[ C \times f(x)  \Bigr] &= C \times \frac{d}{dx} f(x) \\
 \end{align}
 $$
 
@@ -40,9 +72,11 @@ $$
 \begin{align}
 f(x) &= u \times v \\
 f'(x) &= vu' + uv' \\
-\frac{d}{dx} \left(u \times v \right) &= v \frac{du}{dx} + u \frac{dv}{dx}
+\frac{d}{dx} \Bigl(u \times v \Bigr) &= v \frac{du}{dx} + u \frac{dv}{dx}
 \end{align}
 $$
+
+<div style="page-break-after: always;"></div>
 
 ### Differentiation :: Quotient rule
 
@@ -68,9 +102,12 @@ $$
 
 $$
 \begin{align}
-\frac{d}{dx} \sin x &= \cos x \\
-\frac{d}{dx} \cos x &= -\sin x \\
-\frac{d}{dx} \tan x &= \sec^2 x
+\frac{d}{dx} \sin(x) &= \cos(x) \\
+\frac{d}{dx} \cos(x) &= -\sin(x) \\
+\frac{d}{dx} \tan(x) &= \sec^2(x) \\
+\frac{d}{dx} \csc(x) &= -\csc(x)\cot(x) \\
+\frac{d}{dx} \sec(x) &= \sec(x)\tan(x) \\
+\frac{d}{dx} \cot(x) &= -\csc^2(x)
 \end{align}
 $$
 
@@ -78,7 +115,8 @@ $$
 
 $$
 \begin{align}
-\frac{d}{dx} \log_e(x) &= \frac{1}{x} \\
+\frac{d}{dx} \ln(x^n) &= \frac{n}{x} \\
+\frac{d}{dx} \log_a(x) &= \frac{1}{x\ln(a)} \\
 \frac{d}{dx} e^x &= e^x
 \end{align}
 $$
@@ -101,6 +139,8 @@ $$
 \int x^n dx &= \frac{x^{n+1}}{n+1} +C
 \end{align}
 $$
+
+<div style="page-break-after: always;"></div>
 
 ### Integration :: Integration by Parts (Anti-Product & Anti-Quotient)
 
